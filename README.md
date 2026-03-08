@@ -154,7 +154,7 @@ Upcoming projects will include:
 (Add your GitHub profile link)
 
 ## LinkedIn
-(Add your LinkedIn profile link)
+([Add your LinkedIn profile link](https://www.linkedin.com/in/muhammad-taha-khuwaja-498517372/))
 
 ---
 
