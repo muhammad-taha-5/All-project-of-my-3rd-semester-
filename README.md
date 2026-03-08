@@ -151,7 +151,7 @@ Upcoming projects will include:
 # 📫 Contact
 
 ## GitHub
-(Add your GitHub profile link)
+([Add your GitHub profile link](https://github.com/muhammad-taha-5))
 
 ## LinkedIn
 ([Add your LinkedIn profile link](https://www.linkedin.com/in/muhammad-taha-khuwaja-498517372/))
